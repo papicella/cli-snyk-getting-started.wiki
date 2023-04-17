@@ -8,8 +8,8 @@ Note: This does not attempt to replace the Snyk Docs which go into far more deta
 
 # Table of Contents  
 
-1. [Installation](https://github.com/papicella/cli-snyk-getting-started/wiki/2.Installation)
-2. [Version check](https://github.com/papicella/cli-snyk-getting-started/wiki/3.Version-check)
-3. [Authentication](https://github.com/papicella/cli-snyk-getting-started/wiki/2.Installation)
+1. [Installation](https://github.com/papicella/cli-snyk-getting-started/wiki/1.Installation)
+2. [Version check](https://github.com/papicella/cli-snyk-getting-started/wiki/2.Version-check)
+3. [Authentication](https://github.com/papicella/cli-snyk-getting-started/wiki/3.Installation)
 
 
