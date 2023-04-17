@@ -11,3 +11,4 @@ Note: This does not attempt to replace the Snyk Docs which go into far more deta
 1. [Installation](https://github.com/papicella/cli-snyk-getting-started/wiki/1.Installation)
 2. [Version check](https://github.com/papicella/cli-snyk-getting-started/wiki/2.Version-check)
 3. [Authentication](https://github.com/papicella/cli-snyk-getting-started/wiki/3.Installation)
+4. [Snyk ORG](https://github.com/papicella/cli-snyk-getting-started/wiki/4.Snyk-org)
