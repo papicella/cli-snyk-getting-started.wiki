@@ -12,3 +12,7 @@ Note: This does not attempt to replace the Snyk Docs which go into far more deta
 2. [Version check](https://github.com/papicella/cli-snyk-getting-started/wiki/2.Version-check)
 3. [Authentication](https://github.com/papicella/cli-snyk-getting-started/wiki/3.Installation)
 4. [Snyk ORG](https://github.com/papicella/cli-snyk-getting-started/wiki/4.Snyk-org)
+5. [Snyk OSS Demos]()
+6. [Snyk Dockerfile Demos]()
+7. [Snyk Code Demos]()
+8. [Snyk IAC Demos]()
