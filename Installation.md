@@ -1,0 +1,2 @@
+1. Install the Snyk CLI [using the instructions here - https://docs.snyk.io/snyk-cli/install-the-snyk-cli](https://docs.snyk.io/snyk-cli/install-the-snyk-cli)
+2. To Authenticate with Snyk CLI type ```snyk auth``. [For more information, visit https://docs.snyk.io/snyk-cli/commands/auth] (https://docs.snyk.io/snyk-cli/commands/auth)
